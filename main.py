@@ -1,5 +1,5 @@
 from fastapi import FastAPI, Request
-from routers import pdf2img, ine, risk, html2pdf, ade
+from routers import pdf2img, ine, risk, html2pdf
 
 app = FastAPI(
     title="Cuantia Server",
